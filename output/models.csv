@@ -1,0 +1,4 @@
+"model","events","truth","hr","lower","upper"
+"fixed_ever",3700,1.5,0.37,0.35,0.4
+"tv_crude",3700,1.5,1.95,1.82,2.1
+"tv_adjusted",3700,1.5,1.52,1.41,1.63

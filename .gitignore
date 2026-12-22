@@ -1,0 +1,7 @@
+/data/
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+.DS_Store
+Rplots.pdf

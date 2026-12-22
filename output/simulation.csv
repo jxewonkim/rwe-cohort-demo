@@ -1,0 +1,4 @@
+"model","n","reps","truth","mean_hr","log_bias","bias_mcse","covered","coverage_pct","coverage_mcse_pct"
+"fixed_ever",1000,200,1.5,0.3661,-1.4169,0.0082,0,0,0
+"tv_crude",1000,200,1.5,1.9403,0.2514,0.0078,84,42,3.4987
+"tv_adjusted",1000,200,1.5,1.5086,-6e-04,0.008,193,96.5,1.3028

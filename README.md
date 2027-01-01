@@ -1,5 +1,7 @@
 # Does current use of Drug A change the hazard of a first adverse event X?
 
+[![test](https://github.com/jxewonkim/rwe-cohort-demo/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/jxewonkim/rwe-cohort-demo/actions/workflows/test.yml)
+
 **All records are simulated. No real drugs, institutions or patients are involved.**
 The adjusted time-varying Cox model estimated an HR of 1.52 against a true HR of 1.50.
 
